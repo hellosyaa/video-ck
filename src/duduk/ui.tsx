@@ -39,7 +39,7 @@ export const Rise = ({from, children, style, y = 40}: {from: number; children: R
   return <div style={{opacity: p, transform: `translateY(${(1 - p) * y}px)`, ...style}}>{children}</div>;
 };
 
-export const CAPTION_TOP = 1400;
+export const CAPTION_TOP = 1432;
 
 export const Captions = ({scene, dark = true}: {scene: Scene; dark?: boolean}) => {
   const t = useT();
