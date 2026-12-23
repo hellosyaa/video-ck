@@ -27,9 +27,10 @@ sudo apt-get install -y ffmpeg pipx && pipx install yt-dlp
 | `npm run dev` | Buka Remotion Studio untuk preview |
 | `npm run render` | Render `TestVideo` ke `out/test.mp4` |
 | `npm run typecheck` | Semak TypeScript |
+| `python3 scripts/make-test-audio.py` | Jana semula `public/test-audio.wav` |
 
 - `src/Root.tsx`: senarai composition (saiz, fps, tempoh)
-- `src/TestVideo.tsx`: video test 5 saat
+- `src/TestVideo.tsx`: video test 5 saat, dengan audio
 - `public/`: gambar, audio dan klip untuk digunakan dalam video
 - `downloads/`: tempat simpan muat turun yt-dlp (tidak masuk git)
 

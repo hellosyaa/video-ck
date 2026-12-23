@@ -1,8 +1,10 @@
 import {
   AbsoluteFill,
+  Audio,
   Easing,
   interpolate,
   spring,
+  staticFile,
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
@@ -30,6 +32,7 @@ export const TestVideo = ({title, subtitle}: Props) => {
 
   return (
     <AbsoluteFill style={{backgroundColor: '#10131a', fontFamily: 'sans-serif'}}>
+      <Audio src={staticFile('test-audio.wav')} />
       <AbsoluteFill style={{opacity: fadeOut}}>
         {/* Coloured bars sweep across, then the title lands behind them */}
         {BARS.map((color, i) => {
