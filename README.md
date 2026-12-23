@@ -26,10 +26,14 @@ sudo apt-get install -y ffmpeg pipx && pipx install yt-dlp
 | --- | --- |
 | `npm run dev` | Buka Remotion Studio untuk preview |
 | `npm run render` | Render `TestVideo` ke `out/test.mp4` |
+| `npm run render:duduk` | Render video "Duduk antara dua sujud" (9:16) ke `out/duduk-antara-dua-sujud.mp4` |
 | `npm run typecheck` | Semak TypeScript |
 
 - `src/Root.tsx`: senarai composition (saiz, fps, tempoh)
 - `src/TestVideo.tsx`: video test 5 saat
+- `src/duduk/`: video "Duduk antara dua sujud"; suara Ck dalam `public/audio/`, masa setiap perkataan dalam `words.json`
+- `scripts/build-words.py`: jana semula `words.json` daripada masa perkataan ElevenLabs
+- `scripts/stills.mjs`: ambil gambar semakan pada saat tertentu
 - `public/`: gambar, audio dan klip untuk digunakan dalam video
 - `downloads/`: tempat simpan muat turun yt-dlp (tidak masuk git)
 

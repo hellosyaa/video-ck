@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "remotion studio",
     "render": "remotion render TestVideo out/test.mp4",
+    "render:duduk": "remotion render DudukAntaraDuaSujud out/duduk-antara-dua-sujud.mp4 --crf=20",
     "typecheck": "tsc --noEmit"
   },
   "repository": {
