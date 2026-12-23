@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "remotion studio",
     "render": "remotion render TestVideo out/test.mp4",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "render:terengganu": "remotion render Terengganu out/terengganu.mp4 && remotion render TerengganuMenegak out/terengganu-menegak.mp4"
   },
   "repository": {
     "type": "git",
@@ -19,7 +20,9 @@
   },
   "homepage": "https://github.com/hellosyaa/video-ck#readme",
   "dependencies": {
+    "@fontsource/archivo": "^5.3.1",
     "@remotion/cli": "4.0.551",
+    "@remotion/media": "^4.0.551",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.551"

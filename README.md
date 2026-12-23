@@ -26,10 +26,13 @@ sudo apt-get install -y ffmpeg pipx && pipx install yt-dlp
 | --- | --- |
 | `npm run dev` | Buka Remotion Studio untuk preview |
 | `npm run render` | Render `TestVideo` ke `out/test.mp4` |
+| `npm run render:terengganu` | Render video Terengganu, melintang dan menegak, ke `out/` |
 | `npm run typecheck` | Semak TypeScript |
 
 - `src/Root.tsx`: senarai composition (saiz, fps, tempoh)
 - `src/TestVideo.tsx`: video test 5 saat
+- `src/Terengganu.tsx`, `src/terengganuData.ts`: video tempat menarik Terengganu dan skripnya
+- `public/terengganu/KREDIT.md`: kredit dan lesen foto
 - `public/`: gambar, audio dan klip untuk digunakan dalam video
 - `downloads/`: tempat simpan muat turun yt-dlp (tidak masuk git)
 
