@@ -1,0 +1,32 @@
+{
+  "name": "video-ck",
+  "version": "1.0.0",
+  "description": "Video motion graphics dengan Remotion",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render TestVideo out/test.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hellosyaa/video-ck.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hellosyaa/video-ck/issues"
+  },
+  "homepage": "https://github.com/hellosyaa/video-ck#readme",
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  },
+  "private": true
+}
