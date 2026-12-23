@@ -2,7 +2,7 @@ import type {ReactNode} from 'react';
 import {AbsoluteFill, Audio, interpolate, Sequence, staticFile} from 'remotion';
 import {Duduk, Sejadah} from './figures';
 import {ILLUSTRATIONS} from './illustrations';
-import {at, DOA, FPS, SCENES, type Scene} from './timeline';
+import {at, DOA, FPS, SCENES, SPEED, type Scene} from './timeline';
 import {ARAB, C, Captions, ease, Offset, ramp, Rise, SANS, useT} from './ui';
 
 const SPLIT = 850;
@@ -315,7 +315,7 @@ const VIEWS: Record<string, (p: {scene: Scene}) => ReactNode> = {
 
 export const DudukVideo = () => (
   <AbsoluteFill style={{background: C.deep}}>
-    <Audio src={staticFile('audio/narasi.mp3')} />
+    <Audio src={staticFile('audio/narasi.mp3')} playbackRate={SPEED} />
     {SCENES.map((s) => {
       const from = Math.round(s.start * FPS);
       const n = s.id.startsWith('doa') ? Number(s.id.slice(3)) : -1;

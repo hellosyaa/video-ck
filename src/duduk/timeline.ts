@@ -3,8 +3,11 @@ import raw from './words.json';
 export type Word = {t: string; s: number; e: number; ar?: boolean};
 export type Scene = {id: string; start: number; end: number; words: Word[]};
 
-const words = raw as Word[];
-export const DURATION = 195.5;
+/** Kelajuan keseluruhan video (1 = rakaman asal). Suara, sari kata dan babak ikut nilai ini. */
+export const SPEED = 1.15;
+
+const words = (raw as Word[]).map((w) => ({...w, s: w.s / SPEED, e: w.e / SPEED}));
+export const DURATION = 195.5 / SPEED;
 export const FPS = 30;
 
 export const DOA = [
